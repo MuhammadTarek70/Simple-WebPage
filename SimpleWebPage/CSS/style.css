@@ -1,0 +1,121 @@
+.hero {
+  height: 92vh;
+  justify-content: center;
+  text-align: left;
+  background-image: url(../images/20250823_192009.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+}
+.brief {
+  margin: 0%;
+}
+.OurServices {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center; /* vertical */
+  text-align: center; /* optional: center the lines */
+}
+.flexIcons {
+  display: flex;
+  justify-content: space-between; /* horizontal */
+  align-items: center; /* vertical */
+  text-align: center; /* optional: center the lines */
+}
+.flex-icon {
+  background-color: white;
+  padding: 20px 20px;
+  width: 23%;
+  border-radius: 5px;
+}
+
+.Cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* horizontal */
+  align-items: center; /* vertical */
+  text-align: center; /* optional: center the lines */
+}
+.logos {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.logos2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.container-fluid {
+  justify-content: space-around;
+  padding: 0;
+}
+.buttons {
+  display: inline;
+  justify-content: space-between;
+  margin-left: 30px;
+}
+.nav-items {
+  display: inline;
+  justify-content: end;
+}
+.nav-item {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: smaller;
+  background-color: rgb(255, 255, 255);
+  border: none;
+  margin: 5px;
+}
+.main-padding {
+  padding: 0 20%;
+}
+
+@media (max-width: 600px) {
+  .flexIcons {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    justify-content: space-between; /* horizontal */
+    row-gap: 15px;
+    align-items: center; /* vertical */
+    text-align: center; /* optional: center the lines */
+  }
+  .flex-icon {
+    background-color: white;
+    padding: 20px 20px;
+    width: 95%;
+    border-radius: 5px;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+}
+.footer-column2 {
+  width: 30%;
+  text-decoration: none;
+  padding: 0%;
+  margin-left: 25px;
+}
+
+.copyright {
+  margin: 0 auto;
+}
+
+.copyright p {
+  text-align: center;
+  margin: 0;
+}
+
+.copyright span {
+  color: orange;
+  font-weight: bold;
+}
